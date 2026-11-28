@@ -1,0 +1,27 @@
+[project]
+name = "langchain-updated"
+version = "0.1.0"
+description = "Hands-on LangChain v1 notebooks: agents, streaming, tools, messages, structured output and middleware"
+readme = "README.md"
+authors = [
+    { name = "yokeswaran", email = "yokeswaran1718@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "langchain>=1.5.2",
+    "langchain-community>=0.4.2",
+    "langchain-google-genai>=4.5.3",
+    "langchain-groq>=1.2.1",
+    "langchain-openai>=1.8.5",
+    "langgraph>=1.2.24",
+    "python-dotenv>=1.2.4",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+]
+
+[tool.uv]
+# This is a notebook project, not an installable package
+package = false
