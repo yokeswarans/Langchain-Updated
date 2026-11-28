@@ -1,0 +1,23 @@
+# Secrets - never commit API keys
+.env
+.env.*
+!.env.example
+
+# uv / virtual environment
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
