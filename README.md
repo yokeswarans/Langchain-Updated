@@ -13,7 +13,7 @@ All notebooks live in [`UpdatedLangchain/`](UpdatedLangchain/):
 | 3 | [`3-tools.ipynb`](UpdatedLangchain/3-tools.ipynb) | Defining tools with `@tool`, `bind_tools`, the tool execution loop |
 | 4 | [`4-messages.ipynb`](UpdatedLangchain/4-messages.ipynb) | Text vs message prompts, `SystemMessage`, `HumanMessage`, `AIMessage`, `ToolMessage` |
 | 5 | [`5-StructureOutput.ipynb`](UpdatedLangchain/5-StructureOutput.ipynb) | Structured output with Pydantic, TypedDict and dataclasses |
-| 6 | [`6-middleware.ipynb`](UpdatedLangchain/6-middleware.ipynb) | `SummarizationMiddleware` with message and token based triggers |
+| 6 | [`6-middleware.ipynb`](UpdatedLangchain/6-middleware.ipynb) | `SummarizationMiddleware` with message and token based triggers, `HumanInTheLoopMiddleware` for approving, editing or rejecting tool calls |
 
 ## Setup
 
